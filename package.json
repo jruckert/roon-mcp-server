@@ -1,0 +1,49 @@
+{
+  "name": "roon-mcp-server",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol (MCP) server that enables AI assistants like Claude to control your Roon music system",
+  "type": "module",
+  "main": "dist/index.js",
+  "author": "Jonathan Ruckert <github.pushover482@simplelogin.com>",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jruckert/roon-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jruckert/roon-mcp-server/issues"
+  },
+  "homepage": "https://github.com/jruckert/roon-mcp-server#readme",
+  "keywords": [
+    "roon",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "ai",
+    "music",
+    "audio",
+    "home-automation"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "roon-kit": "^0.1.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0"
+  }
+}
