@@ -38,7 +38,7 @@
     "dev": "tsc && node dist/index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.25.2",
     "roon-kit": "^0.1.0",
     "zod": "^3.23.0"
   },
